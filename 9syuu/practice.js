@@ -1,0 +1,10 @@
+"use strict";
+let myname = "村瀬";
+let age = 16;
+let studies = "B2";
+let birthyear = 2025 - age;
+let afterage = age + 10;
+console.log(myname, age, studies);
+console.log(birthyear);
+console.log(afterage);
+console.log(`私の名前は${myname}です。年齢は${age}です。`);
